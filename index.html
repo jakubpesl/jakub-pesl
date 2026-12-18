@@ -46,7 +46,7 @@
   "url": "https://jakubpesl.github.io/jakub-pesl/",
   "name": "Jakub Pešl — European Marketing Communications Manager",
   "inLanguage": "en",
-  "dateModified": "2026-11-12",
+  "dateModified": "2026-12-18",
   "mainEntity": {
     "@type": "Person",
     "@id": "https://jakubpesl.github.io/jakub-pesl/#person",
@@ -1368,6 +1368,10 @@
       margin-bottom: 28px;
     }
     .testimonial-author { display: flex; flex-direction: column; align-items: center; gap: 3px; }
+    /* Two recommendations side by side (stacked on mobile) */
+    .testimonials { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; max-width: 1080px; margin: 0 auto; padding: 32px 0 72px; align-items: start; }
+    .testimonials .testimonial { max-width: none; padding: 0; }
+    .testimonials .testimonial-text { font-size: clamp(18px, 1.75vw, 21px); line-height: 1.55; letter-spacing: -0.01em; }
     .testimonial-name { font-size: 15px; font-weight: 600; color: var(--black); }
     .testimonial-role { font-size: 14px; color: var(--gray-3); }
 
@@ -1749,6 +1753,8 @@
       .lego-quote { gap: 14px; }
       .lego-thumb img { width: 60px; height: 60px; }
       .testimonial { padding: 32px 0 56px; }
+      .testimonials { grid-template-columns: 1fr; gap: 44px; padding: 32px 0 56px; }
+      .testimonials .testimonial { padding: 0; }
       .cta-card { padding: 56px 22px 60px; border-radius: 26px; }
       .journey-grid { grid-template-columns: 1fr; gap: 40px; }
       .journey-intro { position: static; }
@@ -2003,7 +2009,7 @@
       <li><a href="#contact">Contact</a></li>
     </ul>
     <div class="nav-controls">
-      <a href="Jakub-Pesl-CV-article.pdf?v=20261124" target="_blank" class="nav-cv">CV ↓</a>
+      <a href="Jakub-Pesl-CV-article.pdf?v=20261218" target="_blank" class="nav-cv">CV ↓</a>
       <a href="https://www.linkedin.com/in/jakub-pe%C5%A1l" target="_blank" class="nav-cta">LinkedIn ↗</a>
       <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode"><svg class="i"><use href="#i-moon"/></svg></button>
       <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
@@ -2402,7 +2408,7 @@
       <div class="now-card reveal d2">
         <div class="now-head">
           <p class="now-label"><span class="now-dot" aria-hidden="true"></span>Now</p>
-          <p class="now-upd">Updated November 2026</p>
+          <p class="now-upd">Updated for Q1 2027</p>
         </div>
         <h3 class="now-title">What I’m into right now</h3>
         <div class="now-grid">
@@ -2461,17 +2467,29 @@
   <section class="contact" id="contact">
     <div class="container">
 
-      <figure class="testimonial">
-        <span class="testimonial-mark reveal" aria-hidden="true">“</span>
-        <blockquote class="testimonial-text reveal d1">
-          Jakub consistently inspires excellence, empowers colleagues to take ownership,
-          and builds trust across teams.
-        </blockquote>
-        <figcaption class="testimonial-author reveal d2">
-          <span class="testimonial-name">Gabor Szegner</span>
-          <span class="testimonial-role">Senior Marketing Manager, Panasonic</span>
-        </figcaption>
-      </figure>
+      <div class="testimonials">
+        <figure class="testimonial">
+          <span class="testimonial-mark reveal" aria-hidden="true">“</span>
+          <blockquote class="testimonial-text reveal d1">
+            Jakub consistently inspires excellence, empowers colleagues to take ownership,
+            and builds trust across teams.
+          </blockquote>
+          <figcaption class="testimonial-author reveal d2">
+            <span class="testimonial-name">Gabor Szegner</span>
+            <span class="testimonial-role">Senior Marketing Manager, Panasonic</span>
+          </figcaption>
+        </figure>
+        <figure class="testimonial">
+          <span class="testimonial-mark reveal" aria-hidden="true">“</span>
+          <blockquote class="testimonial-text reveal d1">
+            I worked with Jakub for almost nine years at Panasonic. It was he who brought me into the team in 2017, which says a lot about his eye for finding good people. Even as our roles gradually changed, we remained a support for each other, including on projects outside our official job descriptions. Jakub knows how to move things forward and is willing to put in effort and time beyond his regular duties to see things through successfully. Our professional relationship has naturally grown into a friendship.
+          </blockquote>
+          <figcaption class="testimonial-author reveal d2">
+            <span class="testimonial-name">Jan Mikšík</span>
+            <span class="testimonial-role">European Communications Manager, Technics</span>
+          </figcaption>
+        </figure>
+      </div>
 
       <div class="cta-card reveal">
         <p class="label">Contact</p>
@@ -2522,7 +2540,7 @@
       <ul class="footer-links">
         <li><a href="https://www.linkedin.com/in/jakub-pe%C5%A1l" target="_blank">LinkedIn ↗</a></li>
         <li><a href="mailto:pesljakub@gmail.com">pesljakub@gmail.com</a></li>
-        <li><a href="Jakub-Pesl-CV-article.pdf?v=20261124" target="_blank">CV (PDF) ↓</a> · <a href="Jakub-Pesl-CV.pdf?v=20261124" target="_blank">Classic CV</a></li>
+        <li><a href="Jakub-Pesl-CV-article.pdf?v=20261218" target="_blank">CV (PDF) ↓</a> · <a href="Jakub-Pesl-CV.pdf?v=20261218" target="_blank">Classic CV</a></li>
         <li class="lang-switch" aria-label="Language">
           <a href="./" lang="en" aria-current="page">EN</a>
           <a href="cs/" lang="cs" hreflang="cs">CZ</a>
