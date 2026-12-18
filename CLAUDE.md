@@ -22,7 +22,7 @@ Static HTML, no build step, no backend. Hosted on **GitHub Pages from `main`** �
 | `tools/` | PDF build, image conversion, PDF text check |
 
 ## Site structure (both languages)
-Hero → stats → About bento (+ languages line) → **Highlights** (6 project cards with photo fans + "Behind the work" photo wall marquee) → Journey timeline (scroll-driven fill) → Learning (course marquee) + **Now card** (updated Nov 2026, "Happy to talk about" strip) → The whole picture (personal) → testimonial → contact (+ "Ask an AI about me": ChatGPT / Claude / Perplexity links pointing at llms.txt).
+Hero → stats → About bento (+ languages line) → **Highlights** (6 project cards with photo fans + "Behind the work" photo wall marquee) → Journey timeline (scroll-driven fill) → Learning (course marquee) + **Now card** (period as a quarter, now "Q1 2027"; "Happy to talk about" strip) → The whole picture (personal) → testimonial → contact (+ "Ask an AI about me": ChatGPT / Claude / Perplexity links pointing at llms.txt).
 
 Features: View Transitions (thumbnail → lightbox morph, EN⇄CZ cross-fade), CSS scroll-driven animations with `@supports` fallback, Inter variable font, dark mode via `data-theme`, `prefers-reduced-motion` respected. Marquee copies are cloned in JS (not in HTML) so crawlers read text once; gallery clicks are delegated on `document`.
 
@@ -44,7 +44,7 @@ npm run check:pdf    # read PDFs like an AI agent: metadata, spaced-letter words
 ```
 - Pages are fixed A4 with hidden overflow — the build warns if content runs past a page edge; trim text, don't shrink fonts.
 - Keep heading `letter-spacing` ≤ ~0.05em, otherwise PDF text extraction splits words into letters ("C OR E …").
-- After a new CV: **bump `?v=` on all CV links** (nav + footer) in both `index.html` files (GitHub Pages caches 10 min, browsers longer). Current: `?v=20261124`.
+- After a new CV: **bump `?v=` on all CV links** (nav + footer) in both `index.html` files (GitHub Pages caches 10 min, browsers longer). Current: `?v=20261218`.
 - **Private article-CV with phone + home address** (for sending directly, never public): `node ~/dev2/jakub-pesl-private/build-private.cjs` — lives OUTSIDE this public repo, injects the contact at render time → `~/dev2/jakub-pesl-private/` + Windows Desktop. Re-run it after every article change. Never put the phone/address into any file in this repo.
 - New photos: `node tools/make-images.cjs picture2/<file>.jpg img/work/<key>-<n>` (also `--jpeg` for `img/clanek/`).
 
@@ -65,7 +65,7 @@ Simulated AI recruiter (manager-level role): **6/10 → 7/10, "shortlist: yes"**
 Remaining gaps it names: business outcomes (not publishable), digital/performance metrics, single employer, only one testimonial.
 
 ## Open / next
-- [ ] Jakub will collect **LinkedIn recommendations** → add as testimonials (site, CV, llms.txt, article PDFs).
+- [ ] More **recommendations** → add as testimonials (site, CV, llms.txt, article PDFs). Now 2: Gabor Szegner (Senior Marketing Manager, Panasonic) and Jan Mikšík (European Communications Manager, Technics; Dec 2026). Site + llms.txt carry Jan's full text; PDFs only the one-sentence excerpt ("Jakub dokáže věci posouvat kupředu…") — space is tight (classic CV p2 quote box, article p3 "Další reference / Another reference").
 - [ ] Public app for the "Building" tile in the Now card → add link when one exists.
 - [ ] Re-run the AI-recruiter check after the next content change.
 - [ ] Update the Now card (and its date, CV page 3, llms.txt) when focus changes.
